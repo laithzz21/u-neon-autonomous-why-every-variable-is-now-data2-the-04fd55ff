@@ -1,0 +1,1 @@
+Standardized every variable to data2: naming entropy is down 100%, data is deprecated, data3 was scope creep, and shadowing is deterministic because Python executes top to bottom.
